@@ -1,0 +1,12 @@
+D:\examen parcial 1\examen parcial 1\obj\Debug\examen parcial 1.vbprojAssemblyReference.cache
+D:\examen parcial 1\examen parcial 1\obj\Debug\examen_parcial_1.Form1.resources
+D:\examen parcial 1\examen parcial 1\obj\Debug\examen_parcial_1.Resources.resources
+D:\examen parcial 1\examen parcial 1\obj\Debug\examen parcial 1.vbproj.GenerateResource.cache
+D:\examen parcial 1\examen parcial 1\obj\Debug\examen parcial 1.vbproj.CoreCompileInputs.cache
+D:\examen parcial 1\examen parcial 1\bin\Debug\examen parcial 1.exe.config
+D:\examen parcial 1\examen parcial 1\bin\Debug\examen parcial 1.exe
+D:\examen parcial 1\examen parcial 1\bin\Debug\examen parcial 1.pdb
+D:\examen parcial 1\examen parcial 1\bin\Debug\examen parcial 1.xml
+D:\examen parcial 1\examen parcial 1\obj\Debug\examen parcial 1.exe
+D:\examen parcial 1\examen parcial 1\obj\Debug\examen parcial 1.xml
+D:\examen parcial 1\examen parcial 1\obj\Debug\examen parcial 1.pdb
